@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>يوسف عمر — مرشح لمنصب الأمين العام | الملتقى الخامس 2026</title>
+  <meta name="description" content="العرض التفاعلي للترشح لمنصب الأمين العام — يوسف عمر — انتخابات اتحاد الطلاب المصريين في تركيا 2026" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body class="mode-stage">
+  <!-- Interactive Constellation Background -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-vignette" aria-hidden="true"></div>
+
+  <!-- Silent Stage Utilities (Keyboard: B / L) -->
+  <div id="blackout-layer" class="blackout-layer" aria-hidden="true"></div>
+  <div id="laser-dot" class="laser-dot" aria-hidden="true"></div>
+
+  <!-- Minimal Editorial Header (Zero button clutter) -->
+  <header class="story-header" role="banner">
+    <div class="header-right">
+      <img id="union-logo-img" class="union-logo" alt="شعار اتحاد الطلاب المصريين في تركيا" hidden />
+      <span class="brand-tag">انتخابات اتحاد الطلاب المصريين – تركيا <span class="gold-dot">•</span> <span class="num-latin">2026</span></span>
+    </div>
+    <div class="header-left">
+      <span class="forum-tag">الملتقى الخامس <span class="gold-dot">•</span> العهد الجديد</span>
+      <span class="chapter-counter num-latin" id="chapter-counter" dir="ltr">01 / 06</span>
+    </div>
+  </header>
+
+  <!-- Subtle Edge Hover Navigation Zones -->
+  <button class="edge-nav edge-nav-prev" id="edge-prev" aria-label="الفصل السابق" title="السابق (←)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="m9 18 6-6-6-6" />
+    </svg>
+  </button>
+  <button class="edge-nav edge-nav-next" id="edge-next" aria-label="الفصل التالي" title="التالي (Space / →)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="m15 18-6-6 6-6" />
+    </svg>
+  </button>
+
+  <!-- Main Storytelling Stage -->
+  <main id="deck" class="deck" aria-live="polite">
+
+    <!-- CHAPTER 1: PROLOGUE / COVER -->
+    <section class="scene" data-scene="1" data-title="الافتتاحية" id="scene-1">
+      <div class="scene-inner hero-story">
+        <div class="hero-halo" aria-hidden="true">
+          <div class="halo-ring halo-ring-outer"></div>
+          <div class="halo-ring halo-ring-inner"></div>
+        </div>
+
+        <div class="hero-copy">
+          <h1 class="hero-name">يوسف عمر</h1>
+          <p class="hero-role">مرشح لمنصب الأمين العام</p>
+          <div class="hero-rule" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 2: WHO I AM & THE JOURNEY -->
+    <section class="scene" data-scene="2" data-title="من أنا ورحلتي" id="scene-2">
+      <div class="scene-inner">
+        <div class="chapter-head">
+          <span class="chapter-kicker">أولاً - التعريف</span>
+          <h2 class="chapter-title">من أنا ورحلتي في العمل الطلابي</h2>
+        </div>
+
+        <div class="story-bio-grid">
+          <!-- Right: Sculpted Portrait & Academic Foundation -->
+          <div class="identity-col">
+            <figure class="portrait-wrap">
+              <div class="portrait-frame">
+                <img id="portrait-img" alt="يوسف عمر" />
+                <div class="portrait-vignette" aria-hidden="true"></div>
+              </div>
+              <figcaption class="portrait-caption">
+                <span class="caption-name">يوسف عمر</span>
+                <span class="caption-role">مرشح الأمين العام <span class="num-latin">2026</span></span>
+              </figcaption>
+            </figure>
+
+            <div class="edu-lines fragment" data-step="1">
+              <div class="edu-line">
+                <span class="edu-tag">مرحلة الماجستير</span>
+                <p class="edu-title" dir="ltr">M.Sc. Computer Engineering (Prep) — Istanbul Sabahattin Zaim Univ.</p>
+              </div>
+              <div class="edu-line">
+                <span class="edu-tag">مرحلة البكالوريوس</span>
+                <p class="edu-title" dir="ltr">B.Sc. Software Engineering — Istanbul Nişantaşı Univ.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Left: Continuous Glowing Narrative Spine -->
+          <div class="journey-spine-col">
+            <div class="spine-intro">
+              <span class="spine-eyebrow">فصول المسيرة الطلابية</span>
+            </div>
+
+            <div class="story-spine">
+              <div class="spine-line" aria-hidden="true"></div>
+
+              <article class="spine-step fragment" data-step="2">
+                <div class="spine-marker num-latin">1</div>
+                <div class="spine-content">
+                  <h3>عضو اللجنة الخدمية</h3>
+                  <p>إدارة فريق مشترك لـ <span class="num-latin">5</span> اتحادات في فعالية العيد.</p>
+                </div>
+              </article>
+
+              <article class="spine-step fragment" data-step="3">
+                <div class="spine-marker num-latin">2</div>
+                <div class="spine-content">
+                  <h3>رئيس اللجنة الخدمية</h3>
+                  <p>تسهيل شؤون الطلاب ومساعدتهم في ملفات التوقيف.</p>
+                </div>
+              </article>
+
+              <article class="spine-step spine-step-peak fragment" data-step="4">
+                <div class="spine-marker num-latin">3</div>
+                <div class="spine-content">
+                  <h3>الأمين العام للاتحاد</h3>
+                  <p>
+                    تخطيط منضبط أثمر عن
+                    <a id="official-site-link" class="story-link" href="https://www.esunhub.com/" target="_blank" rel="noopener noreferrer">
+                      <span>الموقع الرسمي</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    والهوية الجديدة.
+                  </p>
+                  <div class="proof-links">
+                    <a id="esunhub-link" class="proof-link" href="https://www.esunhub.com/" target="_blank" rel="noopener noreferrer">
+                      <span class="proof-dot"></span>
+                      <span dir="ltr">esunhub.com</span>
+                      <span class="proof-label">— الموقع الرسمي للاتحاد</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a id="instagram-work-link" class="proof-link" href="https://www.instagram.com/p/DbGjQiQjO2z/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer">
+                      <span class="proof-dot"></span>
+                      <span>ما أنجزناه خلال العام الماضي</span>
+                      <span class="proof-label">(Instagram)</span>
+                      <span class="link-arrow" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 3: IMPACT ON THE GROUND (OPEN EDITORIAL METRICS) -->
+    <section class="scene" data-scene="3" data-title="أرقام وإنجازات" id="scene-3">
+      <div class="scene-inner impact-story">
+        <div class="chapter-head">
+          <span class="chapter-kicker">أولاً - التعريف <span class="gold-dot">•</span> أثر ملموس</span>
+          <h2 class="chapter-title">مسؤولية تُرجمت لأرقام حقيقية على الأرض</h2>
+        </div>
+
+        <div class="metrics-strip">
+          <article class="metric-pillar fragment" data-step="1">
+            <div class="metric-num num-latin" dir="ltr" data-count="18" data-prefix="">0</div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <p class="metric-desc">طالباً تم تأجيل التجنيد لهم</p>
+          </article>
+
+          <article class="metric-pillar fragment" data-step="2">
+            <div class="metric-num num-latin" dir="ltr" data-count="200" data-prefix="+">0</div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <p class="metric-desc">استفسار طلابي تمت الإجابة عليه</p>
+          </article>
+
+          <article class="metric-pillar fragment" data-step="3">
+            <div class="metric-num num-latin" dir="ltr" data-count="8" data-prefix="">0</div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <p class="metric-desc">فيديوهات إرشادية لحل المشكلات</p>
+          </article>
+
+          <article class="metric-pillar fragment" data-step="4">
+            <div class="metric-num num-latin" dir="ltr" data-count="150" data-prefix="+">0</div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <p class="metric-desc">طالباً حضروا الفعاليات الكبرى</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: WHY RUN? (NARRATIVE SPLIT-STAGE) -->
+    <section class="scene" data-scene="4" data-title="دوافع الترشح" id="scene-4">
+      <div class="scene-inner motivations-split">
+        <div class="motivations-anchor">
+          <span class="chapter-kicker">ثانياً - لماذا الترشح؟</span>
+          <h2 class="anchor-title">دوافع الترشح</h2>
+          <div class="anchor-line" aria-hidden="true"></div>
+          <p class="anchor-lead">من المعايشة اليومية داخل الفروع... إلى تطوير منظومة العمل لتصل لكل طالب.</p>
+        </div>
+
+        <div class="narrative-list">
+          <article class="narrative-item fragment" data-step="1">
+            <span class="narrative-num num-latin">01</span>
+            <p>تجربتي العملية داخل الفروع منحتني فهماً حقيقياً لاحتياجاتها عن قرب؛ وهو ما يدفعني لتطوير منظومة العمل السابقة.</p>
+          </article>
+
+          <article class="narrative-item fragment" data-step="2">
+            <span class="narrative-num num-latin">02</span>
+            <p>تسهيل التواصل المباشر بين المكتب التنفيذي واتحادات الجامعات عشان نشتغل كفريق واحد.</p>
+          </article>
+
+          <article class="narrative-item fragment" data-step="3">
+            <span class="narrative-num num-latin">03</span>
+            <p>متابعة القرارات والخطط خطوة بخطوة عشان تتحول لشغل حقيقي يخدم الطالب على الأرض.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: THE NORTH STAR (THE HIGHEST GOAL) -->
+    <section class="scene" data-scene="5" data-title="الهدف الأهم" id="scene-5">
+      <div class="scene-inner northstar-story">
+        <span class="chapter-kicker">ثالثاً - خطة العمل <span class="gold-dot">•</span> الهدف الأهم</span>
+        <h2 class="northstar-title">إعداد وتأهيل كوادر طلابية متميزة</h2>
+        <p class="northstar-sub">تطوير مهارات الطلاب في المجالات العملية والتطوعية لبناء طالب مصري متميز.</p>
+
+        <div class="northstar-horizon" aria-hidden="true">
+          <span class="horizon-glow"></span>
+        </div>
+
+        <div class="northstar-triad">
+          <div class="triad-item fragment" data-step="1">
+            <span class="triad-num num-latin">01</span>
+            <span>المجالات العملية</span>
+          </div>
+          <div class="triad-sep" aria-hidden="true">•</div>
+          <div class="triad-item fragment" data-step="2">
+            <span class="triad-num num-latin">02</span>
+            <span>المجالات التطوعية</span>
+          </div>
+          <div class="triad-sep" aria-hidden="true">•</div>
+          <div class="triad-item fragment" data-step="3">
+            <span class="triad-num num-latin">03</span>
+            <span>بناء طالب مصري متميز</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 6: THE ACTION PLAN (INTERACTIVE STORYTELLING RAIL + SPOTLIGHT) -->
+    <section class="scene" data-scene="6" data-title="خطة العمل والأهداف" id="scene-6">
+      <div class="scene-inner roadmap-story">
+        <div class="chapter-head">
+          <span class="chapter-kicker">ثالثاً - خطة العمل</span>
+          <h2 class="chapter-title">أهدافي في حال الفوز بالمنصب</h2>
+        </div>
+
+        <div class="roadmap-stage">
+          <!-- Right: Interactive 5-Chapter Story Rail -->
+          <div class="roadmap-rail" role="tablist" aria-label="الأهداف الخمسة">
+            <button class="rail-item is-active" data-goal="1" role="tab" aria-selected="true">
+              <span class="rail-num num-latin">01</span>
+              <span class="rail-text">
+                <small>الهدف الأول</small>
+                <strong>بيئة عمل تقنية موحدة</strong>
+              </span>
+            </button>
+
+            <button class="rail-item" data-goal="2" role="tab" aria-selected="false">
+              <span class="rail-num num-latin">02</span>
+              <span class="rail-text">
+                <small>الهدف الثاني</small>
+                <strong>ربط اتحادات الجامعات</strong>
+              </span>
+            </button>
+
+            <button class="rail-item" data-goal="3" role="tab" aria-selected="false">
+              <span class="rail-num num-latin">03</span>
+              <span class="rail-text">
+                <small>الهدف الثالث</small>
+                <strong>تنظيم العمل الإداري</strong>
+              </span>
+            </button>
+
+            <button class="rail-item" data-goal="4" role="tab" aria-selected="false">
+              <span class="rail-num num-latin">04</span>
+              <span class="rail-text">
+                <small>الهدف الرابع</small>
+                <strong>التنسيق بين اللجان</strong>
+              </span>
+            </button>
+
+            <button class="rail-item" data-goal="5" role="tab" aria-selected="false">
+              <span class="rail-num num-latin">05</span>
+              <span class="rail-text">
+                <small>الهدف الخامس</small>
+                <strong>التوثيق والشفافية</strong>
+              </span>
+            </button>
+          </div>
+
+          <!-- Left: Dynamic Narrative Spotlight Canvas -->
+          <div class="roadmap-spotlight" id="roadmap-spotlight">
+            <!-- Populated & animated smoothly by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Whisper-Thin Story Progress Bar -->
+  <div class="story-progress-track" aria-hidden="true">
+    <div class="story-progress-fill" id="story-progress-fill"></div>
+  </div>
+
+  <!-- Silent Stage Overlays (Triggered only via keyboard G / P) -->
+  <div id="overview-overlay" class="overview-overlay" role="dialog" aria-modal="true" aria-label="فصول العرض" hidden>
+    <div class="overview-header">
+      <h3>فصول العرض التقديمي</h3>
+      <button class="modal-close" id="btn-close-overview" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="overview-grid" id="overview-grid"></div>
+  </div>
+
+  <aside id="presenter-hud" class="presenter-hud" aria-label="ملاحظات المتحدث" hidden>
+    <div class="hud-header">
+      <strong>ملاحظات المتحدث</strong>
+      <div class="hud-timer-wrap">
+        <span id="hud-timer" class="num-latin">00:00</span>
+        <button id="hud-timer-toggle" class="hud-mini-btn">إيقاف</button>
+        <button id="hud-timer-reset" class="hud-mini-btn">تصفير</button>
+        <button id="hud-close" class="hud-mini-btn" aria-label="إغلاق">✕</button>
+      </div>
+    </div>
+    <div class="hud-body" id="hud-body"></div>
+  </aside>
+</body>
+</html>
